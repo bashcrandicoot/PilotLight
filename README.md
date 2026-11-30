@@ -1,5 +1,7 @@
 # PilotLight
 
+> **Retired November 25, 2026.** PilotLight is no longer maintained as a live product. This repository stays public, and the last release remains available.
+
 <p align="center">
   <img src="docs/images/ember.gif"
        alt="Ember, the PilotLight bot"
@@ -9,7 +11,7 @@
 <p align="center">See when your Mac is busy with a bot.</p>
 
 <p align="center">
-  <a href="https://github.com/bashcrandicoot/PilotLight/releases/download/v1.0.1/PilotLight-1.0.1.dmg"><strong>Download PilotLight 1.0.1</strong></a>
+  Last release: <a href="https://github.com/bashcrandicoot/PilotLight/releases/download/v1.0.1/PilotLight-1.0.1.dmg">PilotLight 1.0.1</a>
 </p>
 
 <p align="center">
